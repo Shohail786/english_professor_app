@@ -1,0 +1,31 @@
+name: english_professor
+description: Offline English learning assistant powered by a locally downloaded GGUF model.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  llama_flutter_android: ^0.2.6
+  dio: ^5.9.0
+  path_provider: ^2.1.5
+  crypto: ^3.0.6
+  flutter_markdown: ^0.7.7
+  flutter_tts: ^4.2.5
+  image_picker: ^1.2.4
+  file_picker: ^13.4.1
+  google_mlkit_text_recognition: ^1.0.3
+  doc_text_extractor: ^2.1.1
+  google_mlkit_translation: ^1.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
